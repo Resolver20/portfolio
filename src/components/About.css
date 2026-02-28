@@ -39,7 +39,7 @@
 
 .stat:hover {
   background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(192, 192, 192, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.35);
   transform: translateY(-2px);
 }
 

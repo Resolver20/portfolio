@@ -1,4 +1,5 @@
 import './About.css';
+import Tenure from './Tenure';
 
 export default function About() {
   return (
@@ -23,8 +24,7 @@ export default function About() {
         </div>
         <div className="about-stats">
           <div className="stat">
-            <span className="stat-value">2+</span>
-            <span className="stat-label">Years Experience</span>
+            <Tenure startUtc="2023-08-01T00:00:00Z" label="Time at Oracle (since Aug 2023)" />
           </div>
           <div className="stat">
             <span className="stat-value">3M+</span>

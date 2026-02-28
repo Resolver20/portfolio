@@ -17,7 +17,7 @@
 }
 
 .experience-card:hover {
-  border-color: rgba(192, 192, 192, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.30);
 }
 
 .experience-header {
@@ -68,4 +68,12 @@
 
 .experience-achievements li:last-child {
   margin-bottom: 0;
+}
+
+.experience-tenure {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
 }

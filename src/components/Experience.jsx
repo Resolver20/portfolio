@@ -1,4 +1,5 @@
 import './Experience.css';
+import Tenure from './Tenure';
 
 const experience = [
   {
@@ -36,6 +37,9 @@ export default function Experience() {
                 <p className="experience-location">{job.location}</p>
               </div>
               <span className="experience-period">{job.period}</span>
+            </div>
+            <div className="experience-tenure">
+              <Tenure startUtc="2023-08-01T00:00:00Z" label="Tenure (live)" />
             </div>
             <ul className="experience-achievements">
               {job.achievements.map((achievement, i) => (

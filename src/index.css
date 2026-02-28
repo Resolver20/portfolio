@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap');
 
 :root {
-  --bg: #0a0a0c;
-  --bg-elevated: #121214;
-  --text: #ffffff;
-  --text-muted: #b8b8bc;
-  --accent: #c0c0c0;
-  --accent-light: #e8e8ec;
-  --diamond-size: 64px;
-  --diamond-line: rgba(255, 255, 255, 0.06);
-  --diamond-glow: rgba(192, 192, 192, 0.10);
+  --bg: #0b1220;
+  --bg-elevated: #0f1a2e;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+
+  /* Professional accent (subtle, employer-friendly) */
+  --accent: #38bdf8;
+  --accent-light: #7dd3fc;
+  --accent-rgb: 56, 189, 248;
 }
 
 * {
@@ -24,22 +24,6 @@ body {
   margin: 0;
   font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
-  background-image:
-    linear-gradient(45deg, var(--diamond-line) 1px, transparent 1px),
-    linear-gradient(-45deg, var(--diamond-line) 1px, transparent 1px),
-    radial-gradient(circle at 20% 10%, var(--diamond-glow) 0%, transparent 45%),
-    radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.06) 0%, transparent 50%);
-  background-size:
-    var(--diamond-size) var(--diamond-size),
-    var(--diamond-size) var(--diamond-size),
-    700px 700px,
-    900px 900px;
-  background-position:
-    0 0,
-    0 0,
-    0 0,
-    0 0;
-  background-attachment: fixed;
   color: var(--text);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;

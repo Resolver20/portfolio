@@ -20,7 +20,7 @@
 }
 
 .skill-category:hover {
-  border-color: rgba(192, 192, 192, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.30);
 }
 
 .skill-category h3 {
